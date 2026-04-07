@@ -1,0 +1,11 @@
+ollama
+pandas
+ipykernel
+openai
+dotenv
+autopep8
+tabulate
+pydantic
+sqlglot
+gradio
+tqdm
