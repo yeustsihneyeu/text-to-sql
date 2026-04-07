@@ -23,3 +23,5 @@ venv/
 env/
 ENV/
 texttosql/
+
+data/olist.sqlite
